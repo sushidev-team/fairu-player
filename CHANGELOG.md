@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.1](https://github.com/sushidev-team/fairu-player/compare/v1.8.0...v1.8.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* **player:** avoid repeated completed-position writes ([#60](https://github.com/sushidev-team/fairu-player/issues/60)) ([7e969c5](https://github.com/sushidev-team/fairu-player/commit/7e969c586f6469ce9cd9e81739869e1e05f052b4))
+* **player:** restore mobile controls and release workflow checks ([2157b3e](https://github.com/sushidev-team/fairu-player/commit/2157b3e2752d156c148ae8b889dbf917a51096da))
+
 ## [1.8.0](https://github.com/sushidev-team/fairu-player/compare/v1.7.0...v1.8.0) (2026-08-25)
 
 
