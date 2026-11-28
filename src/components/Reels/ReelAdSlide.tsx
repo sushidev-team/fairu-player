@@ -335,15 +335,15 @@ export function ReelAdSlide({
       {/* Top bar: ad badge, pod position, remaining time, AdChoices. */}
       <div className="absolute left-0 right-0 top-0 z-20 flex items-start justify-between p-3">
         <div className="flex items-center gap-2">
-          <span className="rounded bg-[var(--fp-color-accent)] px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-black">
+          <span className="rounded-sm bg-[var(--fp-color-accent)] px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-black">
             {labels.ad}
           </span>
           {podSize > 1 && (
-            <span className="rounded bg-black/45 px-1.5 py-0.5 text-[10px] font-medium text-white/90 backdrop-blur-sm">
+            <span className="rounded-sm bg-black/45 px-1.5 py-0.5 text-[10px] font-medium text-white/90 backdrop-blur-xs">
               {podIndex + 1}/{podSize}
             </span>
           )}
-          <span className="rounded bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tabular-nums text-white/90 backdrop-blur-sm">
+          <span className="rounded-sm bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tabular-nums text-white/90 backdrop-blur-xs">
             {interpolateLabel(labels.adCountdown, { seconds: remaining })}
           </span>
         </div>
@@ -358,7 +358,7 @@ export function ReelAdSlide({
               onToggleMute?.();
             }}
             aria-label={muted ? labels.unmute : labels.mute}
-            className="flex h-8 w-8 items-center justify-center rounded-full bg-black/45 text-white backdrop-blur-sm transition-colors hover:bg-black/60"
+            className="flex h-8 w-8 items-center justify-center rounded-full bg-black/45 text-white backdrop-blur-xs transition-colors hover:bg-black/60"
           >
             {muted ? (
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -388,7 +388,7 @@ export function ReelAdSlide({
               }}
               className={cn(
                 'flex items-center gap-1.5 rounded-full bg-black/60 px-3.5 py-2',
-                'text-xs font-semibold text-white backdrop-blur-sm',
+                'text-xs font-semibold text-white backdrop-blur-xs',
                 'transition-colors hover:bg-black/75'
               )}
             >
@@ -399,7 +399,7 @@ export function ReelAdSlide({
               </svg>
             </button>
           ) : (
-            <span className="rounded-full bg-black/45 px-3.5 py-2 text-xs font-medium tabular-nums text-white/80 backdrop-blur-sm">
+            <span className="rounded-full bg-black/45 px-3.5 py-2 text-xs font-medium tabular-nums text-white/80 backdrop-blur-xs">
               {interpolateLabel(labels.skipIn, { seconds: skipCountdown })}
             </span>
           )}

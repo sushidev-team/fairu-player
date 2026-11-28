@@ -91,7 +91,7 @@ export function SubtitleSettings({
           'text-[var(--fp-color-text-secondary)]',
           'transition-colors duration-[var(--fp-transition-fast)]',
           'hover:bg-[var(--fp-color-surface)] hover:text-[var(--fp-color-text)]',
-          'focus:outline-none focus:ring-2 focus:ring-[var(--fp-color-accent)]',
+          'focus:outline-hidden focus:ring-2 focus:ring-[var(--fp-color-accent)]',
           disabled && 'cursor-not-allowed opacity-50',
           isOpen && 'text-[var(--fp-color-accent)]'
         )}
@@ -140,7 +140,7 @@ export function SubtitleSettings({
                     aria-pressed={active}
                     onClick={() => onPresetSelect(preset.name)}
                     className={cn(
-                      'rounded border px-2 py-1 text-xs',
+                      'rounded-sm border px-2 py-1 text-xs',
                       'transition-colors duration-[var(--fp-transition-fast)]',
                       active
                         ? 'border-[var(--fp-color-accent)] text-[var(--fp-color-accent)]'
@@ -208,7 +208,7 @@ export function SubtitleSettings({
                   aria-pressed={style.position === position.value}
                   onClick={() => onStyleChange({ position: position.value })}
                   className={cn(
-                    'flex-1 rounded border px-2 py-1 text-xs',
+                    'flex-1 rounded-sm border px-2 py-1 text-xs',
                     'transition-colors duration-[var(--fp-transition-fast)]',
                     style.position === position.value
                       ? 'border-[var(--fp-color-accent)] text-[var(--fp-color-accent)]'
@@ -226,7 +226,7 @@ export function SubtitleSettings({
             type="button"
             onClick={onReset}
             className={cn(
-              'w-full rounded px-2 py-1.5 text-xs',
+              'w-full rounded-sm px-2 py-1.5 text-xs',
               'text-[var(--fp-color-text-secondary)]',
               'transition-colors duration-[var(--fp-transition-fast)]',
               'hover:bg-[var(--fp-glass-bg)] hover:text-[var(--fp-color-text)]'

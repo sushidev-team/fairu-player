@@ -43,7 +43,7 @@ export function AdSkipButton({
           'px-4 py-2 rounded-full',
           'bg-white/10 border border-white/20',
           'text-white/70 text-sm font-medium',
-          'backdrop-blur-sm',
+          'backdrop-blur-xs',
           className
         )}
       >

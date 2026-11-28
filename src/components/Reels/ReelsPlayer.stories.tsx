@@ -823,7 +823,7 @@ export const WindowingAndPreload: Story = {
                   return (
                     <span
                       key={reel.id}
-                      className="flex h-7 w-7 items-center justify-center rounded text-[11px] tabular-nums"
+                      className="flex h-7 w-7 items-center justify-center rounded-sm text-[11px] tabular-nums"
                       style={{
                         background: isActive
                           ? 'var(--fp-color-accent)'
@@ -1065,10 +1065,10 @@ export const CustomOverlay: Story = {
           config={{ layout: 'fill', ads: { enabled: true, frequency: 3, startAfter: 1, ads: HOUSE_ADS } }}
           renderOverlay={(slide, index) => (
             <div className="pointer-events-none absolute left-3 top-3 z-40 flex flex-col gap-1">
-              <span className="rounded bg-black/60 px-2 py-0.5 font-mono text-[10px] text-white backdrop-blur-sm">
+              <span className="rounded-sm bg-black/60 px-2 py-0.5 font-mono text-[10px] text-white backdrop-blur-xs">
                 slide {index} · {slide.kind}
               </span>
-              <span className="rounded bg-black/60 px-2 py-0.5 font-mono text-[10px] text-white/70 backdrop-blur-sm">
+              <span className="rounded-sm bg-black/60 px-2 py-0.5 font-mono text-[10px] text-white/70 backdrop-blur-xs">
                 {slide.key}
               </span>
             </div>

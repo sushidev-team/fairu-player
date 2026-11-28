@@ -15,7 +15,7 @@ export function PodcastHeader({
   return (
     <div className={cn('flex flex-col sm:flex-row gap-6', className)}>
       {/* Cover artwork with glow effect */}
-      <div className="relative flex-shrink-0">
+      <div className="relative shrink-0">
         {/* Glow effect */}
         <div
           className="absolute inset-0 blur-2xl opacity-30 rounded-xl"
@@ -74,7 +74,7 @@ export function PodcastHeader({
                 'px-6 py-2 rounded-full font-medium text-sm',
                 'bg-[var(--fp-color-primary)] text-white',
                 'hover:bg-[var(--fp-color-primary)]/90 transition-colors',
-                'focus:outline-none focus:ring-2 focus:ring-[var(--fp-color-primary)] focus:ring-offset-2 focus:ring-offset-[var(--fp-glass-bg)]'
+                'focus:outline-hidden focus:ring-2 focus:ring-[var(--fp-color-primary)] focus:ring-offset-2 focus:ring-offset-[var(--fp-glass-bg)]'
               )}
             >
               Subscribe

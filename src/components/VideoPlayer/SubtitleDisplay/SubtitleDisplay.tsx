@@ -49,7 +49,7 @@ export function SubtitleDisplay({
   const cue = (
     <span
       className={cn(
-        'max-w-[80%] whitespace-pre-wrap rounded px-2 py-1 text-center leading-relaxed'
+        'max-w-[80%] whitespace-pre-wrap rounded-sm px-2 py-1 text-center leading-relaxed'
       )}
       style={cueStyle}
     >

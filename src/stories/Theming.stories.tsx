@@ -165,7 +165,7 @@ export const Playground: Story = {
           type={type}
           value={value}
           onChange={(e) => set(e.target.value)}
-          className="h-7 w-24 rounded border-0 bg-transparent"
+          className="h-7 w-24 rounded-sm border-0 bg-transparent"
           style={type === 'text' ? { background: 'var(--fp-color-surface)', color: 'var(--fp-color-text)', padding: '0 6px', fontSize: 12 } : undefined}
         />
       </label>

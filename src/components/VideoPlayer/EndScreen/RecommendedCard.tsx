@@ -87,14 +87,14 @@ export function RecommendedCard({
 
         {/* Duration badge */}
         {video.duration && (
-          <div className="absolute bottom-1 right-1 px-1.5 py-0.5 bg-black/80 text-white text-xs rounded">
+          <div className="absolute bottom-1 right-1 px-1.5 py-0.5 bg-black/80 text-white text-xs rounded-sm">
             {formatTime(video.duration)}
           </div>
         )}
 
         {/* Up next badge */}
         {isUpNext && (
-          <div className="absolute top-1 left-1 px-1.5 py-0.5 bg-white text-black text-xs font-medium rounded">
+          <div className="absolute top-1 left-1 px-1.5 py-0.5 bg-white text-black text-xs font-medium rounded-sm">
             Up next
           </div>
         )}
@@ -108,7 +108,7 @@ export function RecommendedCard({
             <img
               src={video.channelAvatar}
               alt={video.channel || ''}
-              className="w-8 h-8 rounded-full flex-shrink-0"
+              className="w-8 h-8 rounded-full shrink-0"
               loading="lazy"
             />
           )}

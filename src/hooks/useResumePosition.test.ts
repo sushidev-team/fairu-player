@@ -198,4 +198,42 @@ describe('useResumePosition', () => {
     rerender();
     expect(result.current.entry).toBeNull();
   });
+
+  it('does not write or rerender repeatedly for the same completed sample', () => {
+    const storage = vi.spyOn(Storage.prototype, 'setItem');
+    const {result} = renderHook(() => useResumePosition({trackId: 'finished'}));
+    act(() => result.current.save(599, 600));
+    const entry = result.current.entry;
+    storage.mockClear();
+    act(() => { for (let i = 0; i < 100; i++) result.current.save(599, 600); });
+    expect(result.current.entry).toBe(entry);
+    expect(storage).not.toHaveBeenCalled();
+  });
+
+  it('throttles further completed progress after recording the completion transition', () => {
+    const {result} = renderHook(() => useResumePosition({trackId: 'finished', saveInterval: 5000}));
+    act(() => result.current.save(570, 600));
+    act(() => result.current.save(580, 600));
+    expect(result.current.entry?.position).toBe(570);
+    act(() => result.current.save(10, 600));
+    expect(result.current.entry?.completed).toBe(false);
+  });
+
+  it('records the first sample for a different track even inside the previous track throttle window', () => {
+    const {result, rerender} = renderHook(({id}) => useResumePosition({trackId: id}), {initialProps: {id: 'one'}});
+    act(() => result.current.save(120, 600));
+    rerender({id: 'two'});
+    act(() => result.current.save(240, 600));
+    expect(result.current.entry?.position).toBe(240);
+  });
+
+  it('can save an identical position again after the user clears it', () => {
+    const {result} = renderHook(() => useResumePosition({trackId: 'finished'}));
+    act(() => result.current.save(599, 600));
+    act(() => result.current.clear());
+    expect(result.current.entry).toBeNull();
+    act(() => result.current.save(599, 600));
+    expect(result.current.entry?.completed).toBe(true);
+  });
+
 });

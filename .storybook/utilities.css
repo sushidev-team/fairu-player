@@ -1,0 +1,7 @@
+/* Story/demo utilities are not part of the published player's stylesheet. */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@config '../tailwind.config.js';
+@source '../src/**/*.stories.tsx';
+@source '../src/stories';
+@source './';

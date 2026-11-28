@@ -108,7 +108,7 @@ export function EndScreen({
       className={cn(
         'fairu-end-screen',
         'absolute inset-0 z-40',
-        'bg-black/90 backdrop-blur-sm',
+        'bg-black/90 backdrop-blur-xs',
         'flex flex-col',
         'p-4 md:p-6',
         'overflow-hidden',
@@ -171,7 +171,7 @@ export function EndScreen({
           /* Carousel layout */
           <div className="flex gap-3 md:gap-4 overflow-x-auto pb-4 snap-x snap-mandatory">
             {displayedVideos.map((video, index) => (
-              <div key={video.id} className="flex-shrink-0 w-56 md:w-64 snap-start">
+              <div key={video.id} className="shrink-0 w-56 md:w-64 snap-start">
                 <RecommendedCard
                   video={video}
                   onSelect={handleVideoSelect}

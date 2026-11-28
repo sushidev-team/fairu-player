@@ -184,14 +184,14 @@ function PlaylistDemo() {
           {videoPlaylist.map((track, index) => (
             <div
               key={track.id}
-              className={`flex items-center gap-3 p-2 rounded ${
+              className={`flex items-center gap-3 p-2 rounded-sm ${
                 index === currentTrackIndex ? 'bg-white/10' : 'hover:bg-white/5'
               }`}
             >
               <img
                 src={track.poster}
                 alt={track.title}
-                className="w-12 h-8 object-cover rounded"
+                className="w-12 h-8 object-cover rounded-sm"
               />
               <div className="flex-1 min-w-0">
                 <p className={`text-sm truncate ${index === currentTrackIndex ? 'text-white font-medium' : 'text-white/80'}`}>
@@ -200,7 +200,7 @@ function PlaylistDemo() {
                 <p className="text-xs text-white/50">{track.artist}</p>
               </div>
               {index === currentTrackIndex && (
-                <span className="text-xs px-2 py-1 bg-blue-500 rounded">Playing</span>
+                <span className="text-xs px-2 py-1 bg-blue-500 rounded-sm">Playing</span>
               )}
             </div>
           ))}
@@ -246,19 +246,19 @@ function AdTestComponent() {
     <div className="mt-4 flex gap-2">
       <button
         onClick={() => adControls.startAdBreak(samplePreRollAd)}
-        className="px-4 py-2 bg-yellow-500 text-black rounded hover:bg-yellow-400"
+        className="px-4 py-2 bg-yellow-500 text-black rounded-sm hover:bg-yellow-400"
       >
         Play Pre-Roll Ad
       </button>
       <button
         onClick={() => adControls.startAdBreak(sampleMidRollAd)}
-        className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-400"
+        className="px-4 py-2 bg-blue-500 text-white rounded-sm hover:bg-blue-400"
       >
         Play Mid-Roll Ad
       </button>
       <button
         onClick={() => adControls.stopAds()}
-        className="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-400"
+        className="px-4 py-2 bg-red-500 text-white rounded-sm hover:bg-red-400"
       >
         Stop Ads
       </button>
@@ -332,18 +332,18 @@ function VideoPlayerWithAdTest() {
           <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent">
             <div className="flex items-center justify-between mb-2">
               <div className="flex items-center gap-3">
-                <span className="px-2 py-1 bg-yellow-500 text-black text-xs font-bold rounded">AD</span>
+                <span className="px-2 py-1 bg-yellow-500 text-black text-xs font-bold rounded-sm">AD</span>
                 <span className="text-white text-sm">{adState.currentAd?.title}</span>
               </div>
               {adState.canSkip ? (
                 <button
                   onClick={() => adControls.skipAd()}
-                  className="px-4 py-2 bg-white text-black text-sm font-medium rounded"
+                  className="px-4 py-2 bg-white text-black text-sm font-medium rounded-sm"
                 >
                   Skip Ad
                 </button>
               ) : adState.skipCountdown > 0 ? (
-                <span className="px-4 py-2 bg-white/20 text-white text-sm rounded">
+                <span className="px-4 py-2 bg-white/20 text-white text-sm rounded-sm">
                   Skip in {adState.skipCountdown}s
                 </span>
               ) : null}
@@ -787,7 +787,7 @@ function CustomAdComponent({ onComplete, onSkip, canSkip, skipCountdown, duratio
   return (
     <div className="absolute inset-0 bg-gradient-to-br from-purple-900 to-indigo-900 flex flex-col items-center justify-center text-white p-8">
       {/* Ad Badge */}
-      <span className="absolute top-4 left-4 px-3 py-1 bg-yellow-500 text-black text-xs font-bold rounded">
+      <span className="absolute top-4 left-4 px-3 py-1 bg-yellow-500 text-black text-xs font-bold rounded-sm">
         INTERACTIVE AD
       </span>
 
@@ -834,18 +834,18 @@ function CustomAdComponent({ onComplete, onSkip, canSkip, skipCountdown, duratio
         {canSkip ? (
           <button
             onClick={onSkip}
-            className="px-4 py-2 bg-white text-black text-sm font-medium rounded hover:bg-white/90 transition-colors"
+            className="px-4 py-2 bg-white text-black text-sm font-medium rounded-sm hover:bg-white/90 transition-colors"
           >
             Skip Ad
           </button>
         ) : skipCountdown > 0 ? (
-          <span className="px-4 py-2 bg-white/20 text-white text-sm rounded">
+          <span className="px-4 py-2 bg-white/20 text-white text-sm rounded-sm">
             Skip in {skipCountdown}s
           </span>
         ) : (
           <button
             onClick={onComplete}
-            className="px-4 py-2 bg-green-500 text-white text-sm font-medium rounded hover:bg-green-400 transition-colors"
+            className="px-4 py-2 bg-green-500 text-white text-sm font-medium rounded-sm hover:bg-green-400 transition-colors"
           >
             Continue to Video
           </button>
@@ -987,13 +987,13 @@ function FairuVideoDemo() {
       {/* Info Panel */}
       <div className="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-lg p-4 text-white text-sm border border-purple-500">
         <div className="flex items-center gap-2 mb-3">
-          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded">FAIRU.APP</span>
+          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded-sm">FAIRU.APP</span>
           <h3 className="text-lg font-semibold">Video Hosting</h3>
         </div>
         <p className="text-purple-200 mb-4">
           Video-Hosting mit fairu.app - nur UUID benötigt, unterstützt verschiedene Qualitätsstufen.
         </p>
-        <div className="space-y-2 font-mono text-xs bg-black/30 rounded p-3">
+        <div className="space-y-2 font-mono text-xs bg-black/30 rounded-sm p-3">
           <div>
             <span className="text-purple-300">UUID: </span>
             <span className="text-blue-400">{exampleUuid}</span>
@@ -1079,10 +1079,10 @@ function FairuVideoPlaylistDemo() {
       {/* Info Panel */}
       <div className="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-lg p-4 text-white text-sm border border-purple-500">
         <div className="flex items-center gap-2 mb-3">
-          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded">FAIRU.APP</span>
+          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded-sm">FAIRU.APP</span>
           <h3 className="text-lg font-semibold">Video Playlist</h3>
         </div>
-        <pre className="text-xs overflow-x-auto bg-black/30 rounded p-3 text-green-300">
+        <pre className="text-xs overflow-x-auto bg-black/30 rounded-sm p-3 text-green-300">
 {`import { createVideoPlaylistFromFairu } from '@fairu/player';
 
 const playlist = createVideoPlaylistFromFairu([
@@ -1124,14 +1124,14 @@ function FairuHlsDemo() {
       {/* Info Panel */}
       <div className="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-lg p-4 text-white text-sm border border-purple-500">
         <div className="flex items-center gap-2 mb-3">
-          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded">FAIRU.APP</span>
-          <span className="px-2 py-1 bg-green-500 text-xs font-bold rounded">HLS</span>
+          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded-sm">FAIRU.APP</span>
+          <span className="px-2 py-1 bg-green-500 text-xs font-bold rounded-sm">HLS</span>
           <h3 className="text-lg font-semibold">Adaptive Streaming</h3>
         </div>
         <p className="text-purple-200 mb-4">
           HLS-Streaming mit automatischer Qualitätsanpassung basierend auf Bandbreite.
         </p>
-        <div className="font-mono text-xs bg-black/30 rounded p-3">
+        <div className="font-mono text-xs bg-black/30 rounded-sm p-3">
           <div className="mb-2">
             <span className="text-purple-300">HLS URL: </span>
             <span className="text-green-400 break-all">{hlsUrl}</span>
@@ -1404,7 +1404,7 @@ function LogoInteractiveDemo() {
             <select
               value={position}
               onChange={(e) => setPosition(e.target.value as typeof position)}
-              className="w-full bg-gray-700 rounded px-3 py-2 text-sm"
+              className="w-full bg-gray-700 rounded-sm px-3 py-2 text-sm"
             >
               <option value="top-left">Top Left</option>
               <option value="top-right">Top Right</option>
@@ -1418,7 +1418,7 @@ function LogoInteractiveDemo() {
             <select
               value={animationType}
               onChange={(e) => setAnimationType(e.target.value as typeof animationType)}
-              className="w-full bg-gray-700 rounded px-3 py-2 text-sm"
+              className="w-full bg-gray-700 rounded-sm px-3 py-2 text-sm"
             >
               <option value="none">None</option>
               <option value="fade">Fade</option>
@@ -1433,7 +1433,7 @@ function LogoInteractiveDemo() {
               id="hideWithControls"
               checked={hideWithControls}
               onChange={(e) => setHideWithControls(e.target.checked)}
-              className="rounded"
+              className="rounded-sm"
             />
             <label htmlFor="hideWithControls" className="text-sm text-gray-400">
               Hide with controls
@@ -2103,31 +2103,31 @@ function DynamicAdTriggeringDemo() {
           <div className="flex flex-wrap gap-2">
             <button
               onClick={() => showOverlayAd(0)}
-              className="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs rounded-sm transition-colors"
             >
               Show Ad 1 (Bottom)
             </button>
             <button
               onClick={() => showOverlayAd(1)}
-              className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs rounded-sm transition-colors"
             >
               Show Ad 2 (Top)
             </button>
             <button
               onClick={() => hideOverlayAd(0)}
-              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded-sm transition-colors"
             >
               Hide Ad 1
             </button>
             <button
               onClick={() => hideOverlayAd(1)}
-              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded-sm transition-colors"
             >
               Hide Ad 2
             </button>
             <button
               onClick={hideAllOverlayAds}
-              className="px-3 py-1.5 bg-red-600 hover:bg-red-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-red-600 hover:bg-red-700 text-white text-xs rounded-sm transition-colors"
             >
               Hide All
             </button>
@@ -2140,31 +2140,31 @@ function DynamicAdTriggeringDemo() {
           <div className="flex flex-wrap gap-2">
             <button
               onClick={() => showInfoCard(0)}
-              className="px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs rounded-sm transition-colors"
             >
               Show Product Card
             </button>
             <button
               onClick={() => showInfoCard(1)}
-              className="px-3 py-1.5 bg-pink-600 hover:bg-pink-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-pink-600 hover:bg-pink-700 text-white text-xs rounded-sm transition-colors"
             >
               Show Video Card
             </button>
             <button
               onClick={() => hideInfoCard(0)}
-              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded-sm transition-colors"
             >
               Hide Product
             </button>
             <button
               onClick={() => hideInfoCard(1)}
-              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded-sm transition-colors"
             >
               Hide Video
             </button>
             <button
               onClick={hideAllInfoCards}
-              className="px-3 py-1.5 bg-red-600 hover:bg-red-700 text-white text-xs rounded transition-colors"
+              className="px-3 py-1.5 bg-red-600 hover:bg-red-700 text-white text-xs rounded-sm transition-colors"
             >
               Hide All
             </button>
@@ -2175,7 +2175,7 @@ function DynamicAdTriggeringDemo() {
         <div>
           <button
             onClick={resetAll}
-            className="px-3 py-1.5 bg-purple-600 hover:bg-purple-700 text-white text-xs rounded transition-colors"
+            className="px-3 py-1.5 bg-purple-600 hover:bg-purple-700 text-white text-xs rounded-sm transition-colors"
           >
             Reset All Dismissed
           </button>
@@ -2358,12 +2358,12 @@ function EventPipelineDemo() {
       <div className="bg-gradient-to-r from-violet-900 to-purple-900 border border-violet-500 rounded-lg p-4 text-white text-sm">
         <h3 className="font-semibold mb-2">Event Pipeline Demo</h3>
         <p className="text-violet-200 text-xs mb-3">
-          Control ads from anywhere using <code className="bg-black/30 px-1 rounded">AdEventBus</code>.
+          Control ads from anywhere using <code className="bg-black/30 px-1 rounded-sm">AdEventBus</code>.
           Events can come from analytics, timers, WebSockets, or any external source.
         </p>
         <div className="flex items-center gap-2 text-xs">
           <span className="text-violet-300">Last trigger:</span>
-          <span className="px-2 py-0.5 bg-violet-500 rounded font-mono">{triggerSource}</span>
+          <span className="px-2 py-0.5 bg-violet-500 rounded-sm font-mono">{triggerSource}</span>
         </div>
       </div>
 
@@ -2386,25 +2386,25 @@ function EventPipelineDemo() {
           <div className="space-y-2">
             <button
               onClick={() => showOverlayAd(eventOverlayAds[0], 'manual')}
-              className="w-full px-3 py-1.5 bg-violet-600 hover:bg-violet-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-violet-600 hover:bg-violet-700 text-white text-xs rounded-sm"
             >
               Show Overlay Ad
             </button>
             <button
               onClick={() => showInfoCard(eventInfoCards[0], 'manual')}
-              className="w-full px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs rounded-sm"
             >
               Show Product Card
             </button>
             <button
               onClick={() => hideAllOverlayAds('manual')}
-              className="w-full px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded-sm"
             >
               Hide All Overlays
             </button>
             <button
               onClick={() => hideAllInfoCards('manual')}
-              className="w-full px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-gray-600 hover:bg-gray-700 text-white text-xs rounded-sm"
             >
               Hide All Cards
             </button>
@@ -2419,13 +2419,13 @@ function EventPipelineDemo() {
           <div className="space-y-2">
             <button
               onClick={() => showOverlayAd(eventOverlayAds[0], 'analytics')}
-              className="w-full px-3 py-1.5 bg-green-600 hover:bg-green-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-green-600 hover:bg-green-700 text-white text-xs rounded-sm"
             >
               User Milestone
             </button>
             <button
               onClick={() => showInfoCard(eventInfoCards[0], 'analytics')}
-              className="w-full px-3 py-1.5 bg-green-600 hover:bg-green-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-green-600 hover:bg-green-700 text-white text-xs rounded-sm"
             >
               High Engagement
             </button>
@@ -2440,13 +2440,13 @@ function EventPipelineDemo() {
           <div className="space-y-2">
             <button
               onClick={() => showOverlayAd(eventOverlayAds[1], 'e-commerce')}
-              className="w-full px-3 py-1.5 bg-orange-600 hover:bg-orange-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-orange-600 hover:bg-orange-700 text-white text-xs rounded-sm"
             >
               Cart Abandoned
             </button>
             <button
               onClick={() => resetDismissed('admin')}
-              className="w-full px-3 py-1.5 bg-purple-600 hover:bg-purple-700 text-white text-xs rounded"
+              className="w-full px-3 py-1.5 bg-purple-600 hover:bg-purple-700 text-white text-xs rounded-sm"
             >
               Admin: Reset All
             </button>

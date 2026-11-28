@@ -53,11 +53,11 @@ export function VideoOverlay({
           className={cn(
             'relative z-10',
             'w-20 h-20 rounded-full',
-            'bg-white/20 backdrop-blur-sm',
+            'bg-white/20 backdrop-blur-xs',
             'flex items-center justify-center',
             'transition-all duration-200',
             'hover:bg-white/30 hover:scale-110',
-            'focus:outline-none focus:ring-2 focus:ring-white/50'
+            'focus:outline-hidden focus:ring-2 focus:ring-white/50'
           )}
           onClick={(e) => {
             e.stopPropagation();

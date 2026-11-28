@@ -70,7 +70,7 @@ export function SkipButton({
         'hover:bg-[var(--fp-color-surface-hover)]',
         'active:scale-95',
         'transition-all duration-200',
-        'focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)]',
+        'focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)]',
         disabled && 'opacity-50 cursor-not-allowed hover:bg-transparent',
         className
       )}

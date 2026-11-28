@@ -53,14 +53,14 @@ export function ChapterList({
                   <img
                     src={chapter.image}
                     alt=""
-                    className="w-10 h-10 rounded object-cover flex-shrink-0"
+                    className="w-10 h-10 rounded-sm object-cover shrink-0"
                   />
                 )}
 
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">
                     {isActive && (
-                      <span className="w-2 h-2 rounded-full bg-[var(--fp-color-primary)] flex-shrink-0" />
+                      <span className="w-2 h-2 rounded-full bg-[var(--fp-color-primary)] shrink-0" />
                     )}
                     <span
                       className={cn(

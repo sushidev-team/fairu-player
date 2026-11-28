@@ -103,7 +103,7 @@ export function GestureOverlay({
           key={seq}
           className={cn(
             'flex flex-col items-center gap-1 rounded-full bg-black/50 px-5 py-4',
-            'text-white backdrop-blur-sm',
+            'text-white backdrop-blur-xs',
             'fp-gesture-flash'
           )}
           // The animation has to last as long as the element does, or a longer

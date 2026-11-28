@@ -1460,6 +1460,9 @@ npm run build:lib
 npm run typecheck
 ```
 
+Release authentication, exact-tag builds and failed-publication recovery are
+documented in [Releasing](docs/RELEASING.md).
+
 ## Fairu.app Hosting
 
 The player includes built-in support for [fairu.app](https://fairu.app) as a media hosting solution. When using fairu.app, you only need to provide the file UUID - the player automatically constructs the correct URLs for media files and cover images.
@@ -1622,3 +1625,7 @@ This software is source available under a custom license. You can use, modify, a
 For alternative licensing arrangements, contact support@sushi.dev.
 
 See [LICENSE](./LICENSE) for the full license text.
+
+### Compiled stylesheet compatibility
+
+The distributed CSS is built with Tailwind 4 and requires Safari 16.4+, Chrome 111+, or Firefox 128+. Existing layout, radius, blur and keyboard-focus styles are migrated to their equivalent utilities; no Tailwind installation is needed by consumers. Runtime utility scanning excludes tests and Storybook; demo-only utilities are compiled separately. See the [Tailwind upgrade guide](https://tailwindcss.com/docs/upgrade-guide).

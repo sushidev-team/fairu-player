@@ -79,7 +79,7 @@ export function AdChoicesIcon({ icons, adId, className, size = 16 }: AdChoicesIc
     />
   );
 
-  const shared = cn('block overflow-hidden rounded-sm bg-white/80', className);
+  const shared = cn('block overflow-hidden rounded-xs bg-white/80', className);
   const style = { width: size, height: size };
 
   // Without a click-through there is nothing to navigate to, and a link that

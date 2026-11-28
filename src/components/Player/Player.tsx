@@ -103,7 +103,7 @@ export function PlayerInner({
       {currentTrack && (
         <div className="relative flex items-center gap-4 mb-5">
           {currentTrack.artwork && (
-            <div className="relative flex-shrink-0">
+            <div className="relative shrink-0">
               {/* Artwork glow reflection */}
               <div
                 className="absolute inset-0 blur-xl opacity-40 rounded-lg"

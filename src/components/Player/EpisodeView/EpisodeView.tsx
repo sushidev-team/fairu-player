@@ -87,7 +87,7 @@ export function EpisodeView({
       {/* Header with Cover and Info */}
       <div className="flex gap-4 p-4">
         {/* Cover Art */}
-        <div className="flex-shrink-0">
+        <div className="shrink-0">
           {artwork ? (
             <div className="relative">
               <img
@@ -96,7 +96,7 @@ export function EpisodeView({
                 className="w-24 h-24 sm:w-32 sm:h-32 rounded-lg object-cover shadow-md"
               />
               {isPlaying && (
-                <div className="absolute bottom-1 left-1 bg-black/60 backdrop-blur-sm rounded-full p-1">
+                <div className="absolute bottom-1 left-1 bg-black/60 backdrop-blur-xs rounded-full p-1">
                   <NowPlayingIndicator isPlaying={isPlaying} size="sm" bars={3} />
                 </div>
               )}

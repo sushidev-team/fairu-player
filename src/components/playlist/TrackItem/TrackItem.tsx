@@ -33,7 +33,7 @@ export function TrackItem({
       aria-current={isActive ? 'true' : undefined}
     >
       {/* Track number or playing indicator */}
-      <div className="w-6 h-6 flex items-center justify-center flex-shrink-0">
+      <div className="w-6 h-6 flex items-center justify-center shrink-0">
         {isActive && isPlaying ? (
           <NowPlayingIndicator isPlaying={isPlaying} size="sm" bars={3} />
         ) : (
@@ -48,7 +48,7 @@ export function TrackItem({
         <img
           src={track.artwork}
           alt=""
-          className="w-10 h-10 rounded object-cover flex-shrink-0"
+          className="w-10 h-10 rounded-sm object-cover shrink-0"
         />
       )}
 
@@ -73,7 +73,7 @@ export function TrackItem({
 
       {/* Duration */}
       {track.duration && (
-        <span className="text-xs text-[var(--fp-color-text-muted)] flex-shrink-0">
+        <span className="text-xs text-[var(--fp-color-text-muted)] shrink-0">
           {formatTime(track.duration)}
         </span>
       )}

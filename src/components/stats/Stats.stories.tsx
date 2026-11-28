@@ -252,7 +252,7 @@ function CombinedDemo() {
             alt="Video thumbnail"
             className="w-full h-full object-cover"
           />
-          <div className="absolute bottom-2 right-2 px-2 py-1 bg-black/80 text-white text-xs rounded">
+          <div className="absolute bottom-2 right-2 px-2 py-1 bg-black/80 text-white text-xs rounded-sm">
             10:34
           </div>
         </div>

@@ -78,7 +78,7 @@ export function ShareButton({
           'text-[var(--fp-color-text-secondary)]',
           'transition-colors duration-[var(--fp-transition-fast)]',
           'hover:bg-[var(--fp-color-surface)] hover:text-[var(--fp-color-text)]',
-          'focus:outline-none focus:ring-2 focus:ring-[var(--fp-color-accent)]',
+          'focus:outline-hidden focus:ring-2 focus:ring-[var(--fp-color-accent)]',
           outcome === 'copied' && 'text-[var(--fp-color-accent)]',
           disabled && 'cursor-not-allowed opacity-50',
           className
