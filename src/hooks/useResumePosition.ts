@@ -87,6 +87,13 @@ export function useResumePosition(
 
   // Last write time, for throttling. A ref, not state: it must not re-render.
   const lastSaveRef = useRef(0);
+  const lastSnapshotRef = useRef<{
+    key: string;
+    trackId: string;
+    position: number;
+    duration: number | undefined;
+    completed: boolean;
+  } | null>(null);
 
   useEffect(() => {
     if (!enabled) {
@@ -119,10 +126,19 @@ export function useResumePosition(
           ? position / duration >= completedThreshold
           : false;
 
-      // Throttle — but never drop the write that flips `completed`, which is a
-      // one-shot state change rather than a running position.
-      if (!completed && now - lastSaveRef.current < saveInterval) return;
+      const previous = lastSnapshotRef.current;
+      const sameTrack = previous?.key === key && previous.trackId === trackId;
+      if (sameTrack && previous.position === position && previous.duration === duration
+        && previous.completed === completed) return;
+
+      // Completion bypasses throttling once. Repeated completed samples must
+      // not update React state from the provider's progress-saving effect.
+      const completionChanged = sameTrack
+        ? previous.completed !== completed
+        : completed;
+      if (sameTrack && !completionChanged && now - lastSaveRef.current < saveInterval) return;
       lastSaveRef.current = now;
+      lastSnapshotRef.current = { key, trackId, position, duration, completed };
 
       setMap((prev) => {
         const next: ResumeMap = {
@@ -162,6 +178,7 @@ export function useResumePosition(
 
   const clear = useCallback(() => {
     if (!trackId) return;
+    lastSnapshotRef.current = null;
     setMap((prev) => {
       if (!(trackId in prev)) return prev;
       const next = { ...prev };
@@ -172,6 +189,7 @@ export function useResumePosition(
   }, [trackId, enabled, key]);
 
   const clearAll = useCallback(() => {
+    lastSnapshotRef.current = null;
     removeStored(key);
     setMap({});
   }, [key]);
