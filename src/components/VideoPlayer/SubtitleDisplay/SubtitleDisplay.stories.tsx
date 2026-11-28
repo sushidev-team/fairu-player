@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { SubtitleDisplay } from './SubtitleDisplay';
+import { DEFAULT_SUBTITLE_STYLE } from '@/core/subtitleStyle';
+const meta = { title:'Video/SubtitleDisplay',component:SubtitleDisplay,decorators:[(Story)=><div style={{position:'relative',width:640,height:360,background:'#121212'}}><Story /></div>],args:{text:'A clear caption for every viewer.',style:DEFAULT_SUBTITLE_STYLE} } satisfies Meta<typeof SubtitleDisplay>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Overlay: Story = {};
+export const BelowVideo: Story = {args:{mode:'below'}};
+export const SpeakerAndMultiline: Story = {args:{text:'Welcome to the programme.\nMake yourself comfortable.',speaker:'Host'}};
+export const LargeType: Story = {args:{style:{...DEFAULT_SUBTITLE_STYLE,fontSize:32}}};
