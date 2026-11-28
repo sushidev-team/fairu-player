@@ -333,7 +333,7 @@ function ReelsPlayerInner({
       aria-label={labels.reelsFeed}
       tabIndex={0}
       className={cn(
-        'fairu-reels relative overflow-hidden bg-black outline-none select-none',
+        'fairu-reels relative overflow-hidden bg-black outline-hidden select-none',
         // Every slide is absolutely positioned, so the container has no intrinsic
         // height — it must always get one from somewhere or it collapses to 0.
         //
@@ -446,7 +446,7 @@ function ReelsPlayerInner({
 
       {/* Slide counter. */}
       {features.counter && slides.length > 0 && (
-        <div className="absolute right-3 top-3 z-30 rounded-full bg-black/45 px-2 py-0.5 text-[11px] font-medium tabular-nums text-white/90 backdrop-blur-sm">
+        <div className="absolute right-3 top-3 z-30 rounded-full bg-black/45 px-2 py-0.5 text-[11px] font-medium tabular-nums text-white/90 backdrop-blur-xs">
           {activeIndex + 1} / {slides.length}
         </div>
       )}
@@ -461,7 +461,7 @@ function ReelsPlayerInner({
             aria-label={labels.previousReel}
             className={cn(
               'pointer-events-auto flex h-9 w-9 items-center justify-center rounded-full',
-              'bg-black/40 text-white backdrop-blur-sm transition-opacity hover:bg-black/60',
+              'bg-black/40 text-white backdrop-blur-xs transition-opacity hover:bg-black/60',
               activeIndex === 0 && 'opacity-30'
             )}
           >
@@ -476,7 +476,7 @@ function ReelsPlayerInner({
             aria-label={labels.nextReel}
             className={cn(
               'pointer-events-auto flex h-9 w-9 items-center justify-center rounded-full',
-              'bg-black/40 text-white backdrop-blur-sm transition-opacity hover:bg-black/60',
+              'bg-black/40 text-white backdrop-blur-xs transition-opacity hover:bg-black/60',
               (activeIndex >= slides.length - 1 || advanceBlocked) && 'opacity-30'
             )}
           >

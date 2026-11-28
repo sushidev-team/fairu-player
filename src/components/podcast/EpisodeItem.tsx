@@ -35,7 +35,7 @@ export function EpisodeItem({
     >
       {/* Artwork */}
       {episode.artwork && (
-        <div className="relative flex-shrink-0">
+        <div className="relative shrink-0">
           <img
             src={episode.artwork}
             alt=""
@@ -94,7 +94,7 @@ export function EpisodeItem({
 
       {/* Duration */}
       {episode.duration && (
-        <div className="flex-shrink-0 text-right">
+        <div className="shrink-0 text-right">
           <span className="text-sm text-[var(--fp-color-text-muted)]">
             {formatTime(episode.duration)}
           </span>

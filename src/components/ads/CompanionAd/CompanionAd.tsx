@@ -118,7 +118,7 @@ export function CompanionAd({
 
       {showCompanion && (
         <>
-          <span className="absolute left-2 top-2 rounded bg-[var(--fp-color-accent)] px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-black">
+          <span className="absolute left-2 top-2 rounded-sm bg-[var(--fp-color-accent)] px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-black">
             {labels.ad}
           </span>
 

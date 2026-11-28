@@ -81,7 +81,7 @@ export function AutoPlayCountdown({
       className={cn(
         'fairu-autoplay-countdown',
         'w-full',
-        'bg-black/60 backdrop-blur-sm',
+        'bg-black/60 backdrop-blur-xs',
         'rounded-lg',
         'p-3',
         className
@@ -89,7 +89,7 @@ export function AutoPlayCountdown({
     >
       <div className="flex items-center gap-3">
         {/* Thumbnail */}
-        <div className="relative w-24 h-14 flex-shrink-0 rounded overflow-hidden">
+        <div className="relative w-24 h-14 shrink-0 rounded-sm overflow-hidden">
           <img
             src={video.thumbnail}
             alt={video.title}
@@ -153,7 +153,7 @@ export function AutoPlayCountdown({
         </div>
 
         {/* Actions */}
-        <div className="flex gap-2 flex-shrink-0">
+        <div className="flex gap-2 shrink-0">
           {!isPaused && (
             <button
               onClick={handleCancel}
@@ -161,7 +161,7 @@ export function AutoPlayCountdown({
                 'px-3 py-1.5',
                 'bg-white/10 hover:bg-white/20',
                 'text-white text-xs font-medium',
-                'rounded',
+                'rounded-sm',
                 'transition-colors'
               )}
             >
@@ -174,7 +174,7 @@ export function AutoPlayCountdown({
               'px-3 py-1.5',
               'bg-white hover:bg-white/90',
               'text-black text-xs font-medium',
-              'rounded',
+              'rounded-sm',
               'transition-colors'
             )}
           >

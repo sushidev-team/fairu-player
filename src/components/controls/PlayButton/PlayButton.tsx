@@ -70,7 +70,7 @@ export function PlayButton({
         'bg-[var(--fp-color-accent)] text-black',
         'transition-all duration-[var(--fp-transition-morph)]',
         'hover:bg-[var(--fp-color-accent-hover)] hover:scale-105',
-        'focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--fp-color-background)]',
+        'focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--fp-color-background)]',
         sizeClasses[size],
         isPressed && 'scale-92',
         disabled && 'opacity-50 cursor-not-allowed hover:scale-100',

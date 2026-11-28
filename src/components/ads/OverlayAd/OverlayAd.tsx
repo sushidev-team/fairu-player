@@ -123,7 +123,7 @@ export function OverlayAd({
         <button
           onClick={handleClose}
           className={cn(
-            'flex-shrink-0 mr-2',
+            'shrink-0 mr-2',
             'w-7 h-7',
             'flex items-center justify-center',
             'bg-black/70 hover:bg-black/90',
@@ -155,7 +155,7 @@ export function OverlayAd({
       <div
         className={cn(
           'relative flex-1',
-          'bg-black/90 backdrop-blur-sm',
+          'bg-black/90 backdrop-blur-xs',
           'rounded-lg overflow-hidden',
           'shadow-2xl',
           'cursor-pointer',
@@ -171,7 +171,7 @@ export function OverlayAd({
         aria-label={ad.altText || 'Sponsored content'}
       >
         {/* Ad badge */}
-        <div className="flex-shrink-0 px-3 py-2 bg-yellow-500/90 self-stretch flex items-center">
+        <div className="shrink-0 px-3 py-2 bg-yellow-500/90 self-stretch flex items-center">
           <span className="text-black text-[10px] font-bold tracking-wide">
             AD
           </span>
@@ -189,7 +189,7 @@ export function OverlayAd({
 
         {/* Click hint */}
         {ad.clickThroughUrl && (
-          <div className="flex-shrink-0 px-3 py-2 self-stretch flex items-center border-l border-white/10 hover:bg-white/5 transition-colors">
+          <div className="shrink-0 px-3 py-2 self-stretch flex items-center border-l border-white/10 hover:bg-white/5 transition-colors">
             <span className="text-white/80 text-xs font-medium whitespace-nowrap flex items-center gap-1">
               Learn more
               <svg

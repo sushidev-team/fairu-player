@@ -251,7 +251,7 @@ function VideoPlayerInner({
                 <div className="flex items-center justify-between mb-2">
                   {/* Ad badge */}
                   <div className="flex items-center gap-3">
-                    <span className="px-2 py-1 bg-yellow-500 text-black text-xs font-bold rounded">
+                    <span className="px-2 py-1 bg-yellow-500 text-black text-xs font-bold rounded-sm">
                       {labels.ad}
                     </span>
                     {adState.currentAd?.title && (
@@ -268,12 +268,12 @@ function VideoPlayerInner({
                   {adState.canSkip ? (
                     <button
                       onClick={adControls.skipAd}
-                      className="px-4 py-2 bg-white text-black text-sm font-medium rounded hover:bg-white/90 transition-colors"
+                      className="px-4 py-2 bg-white text-black text-sm font-medium rounded-sm hover:bg-white/90 transition-colors"
                     >
                       {labels.skipAd}
                     </button>
                   ) : adState.skipCountdown > 0 ? (
-                    <span className="px-4 py-2 bg-white/20 text-white text-sm rounded">
+                    <span className="px-4 py-2 bg-white/20 text-white text-sm rounded-sm">
                       {interpolateLabel(labels.skipIn, { seconds: adState.skipCountdown })}
                     </span>
                   ) : null}

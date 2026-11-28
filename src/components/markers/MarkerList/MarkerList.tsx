@@ -50,7 +50,7 @@ export function MarkerList({
                   <img
                     src={marker.previewImage}
                     alt=""
-                    className="rounded object-cover flex-shrink-0"
+                    className="rounded-sm object-cover shrink-0"
                     style={{ width: 64, height: 36 }}
                   />
                 )}
@@ -59,7 +59,7 @@ export function MarkerList({
                   <div className="flex items-center gap-2">
                     {isActive && (
                       <span
-                        className="w-2 h-2 rounded-full flex-shrink-0"
+                        className="w-2 h-2 rounded-full shrink-0"
                         style={{ backgroundColor: marker.color || 'var(--fp-color-accent)' }}
                       />
                     )}

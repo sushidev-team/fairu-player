@@ -1625,3 +1625,7 @@ This software is source available under a custom license. You can use, modify, a
 For alternative licensing arrangements, contact support@sushi.dev.
 
 See [LICENSE](./LICENSE) for the full license text.
+
+### Compiled stylesheet compatibility
+
+The distributed CSS is built with Tailwind 4 and requires Safari 16.4+, Chrome 111+, or Firefox 128+. Existing layout, radius, blur and keyboard-focus styles are migrated to their equivalent utilities; no Tailwind installation is needed by consumers. Runtime utility scanning excludes tests and Storybook; demo-only utilities are compiled separately. See the [Tailwind upgrade guide](https://tailwindcss.com/docs/upgrade-guide).

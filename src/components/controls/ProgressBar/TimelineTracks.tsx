@@ -211,7 +211,7 @@ export function TimelineTracks({
               role="group"
               aria-label={track.label ?? `Track ${track.id}`}
               className={cn(
-                'relative w-full rounded-sm',
+                'relative w-full rounded-xs',
                 'bg-[var(--fp-progress-bg)]',
                 track.editable && !disabled && 'cursor-copy',
                 disabled && 'opacity-50'
@@ -282,14 +282,14 @@ export function TimelineTracks({
                     className={cn(
                       'absolute inset-y-0 flex items-center justify-center',
                       'transition-[opacity,transform] duration-100',
-                      isRange ? 'rounded-sm' : 'rounded-full',
+                      isRange ? 'rounded-xs' : 'rounded-full',
                       // A point has no width of its own, so it is centred on its time.
                       !isRange && 'w-2 -translate-x-1/2',
                       track.movable && !disabled && 'cursor-ew-resize',
                       action.disabled && 'opacity-40',
                       selected && 'ring-1 ring-white ring-offset-0',
                       active && 'brightness-125',
-                      'focus:outline-none focus-visible:ring-2 focus-visible:ring-white'
+                      'focus:outline-hidden focus-visible:ring-2 focus-visible:ring-white'
                     )}
                     style={{
                       left: `${left}%`,
@@ -338,7 +338,7 @@ export function TimelineTracks({
                   style={{ left: `${hover.left}%` }}
                 >
                   <span
-                    className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded px-1 text-[9px] tabular-nums"
+                    className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-sm px-1 text-[9px] tabular-nums"
                     style={{
                       background: 'var(--fp-color-surface)',
                       color: 'var(--fp-color-text-secondary)',

@@ -49,7 +49,7 @@ export function EpisodeList({
               className={cn(
                 'appearance-none bg-[var(--fp-color-surface)] text-[var(--fp-color-text)]',
                 'text-sm px-3 py-1.5 pr-8 rounded-lg border border-[var(--fp-glass-border)]',
-                'cursor-pointer focus:outline-none focus:ring-2 focus:ring-[var(--fp-color-primary)]'
+                'cursor-pointer focus:outline-hidden focus:ring-2 focus:ring-[var(--fp-color-primary)]'
               )}
             >
               {sortOptions.map((option) => (

@@ -1,3 +1,4 @@
+import './utilities.css';
 import type { Decorator, Preview } from '@storybook/react';
 import '../src/styles/base.css';
 

@@ -69,11 +69,11 @@ export function QualitySelector({
         onClick={() => setIsOpen(!isOpen)}
         disabled={disabled}
         className={cn(
-          'px-2 py-1 rounded text-sm',
+          'px-2 py-1 rounded-sm text-sm',
           'text-[var(--fp-color-text-secondary)] hover:text-[var(--fp-color-text-primary)]',
           'hover:bg-[var(--fp-color-surface-hover)]',
           'transition-colors duration-[var(--fp-transition-fast)]',
-          'focus:outline-none focus:ring-2 focus:ring-[var(--fp-color-accent)]/50',
+          'focus:outline-hidden focus:ring-2 focus:ring-[var(--fp-color-accent)]/50',
           disabled && 'opacity-50 cursor-not-allowed'
         )}
         aria-label={labels.selectQuality}

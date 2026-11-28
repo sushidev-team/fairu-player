@@ -102,6 +102,6 @@ describe('AdSkipButton', () => {
 
   it('applies backdrop-blur to countdown', () => {
     const { container } = render(<AdSkipButton canSkip={false} countdown={3} />);
-    expect(container.firstElementChild?.className).toContain('backdrop-blur-sm');
+    expect(container.firstElementChild?.className).toContain('backdrop-blur-xs');
   });
 });

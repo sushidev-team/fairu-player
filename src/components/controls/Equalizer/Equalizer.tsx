@@ -104,7 +104,7 @@ export function Equalizer({
               disabled={inert}
               onClick={() => onPresetSelect(preset.name)}
               className={cn(
-                'rounded border px-2 py-1 text-xs',
+                'rounded-sm border px-2 py-1 text-xs',
                 'transition-colors duration-[var(--fp-transition-fast)]',
                 currentPreset === preset.name
                   ? 'border-[var(--fp-color-accent)] text-[var(--fp-color-accent)]'
@@ -164,7 +164,7 @@ export function Equalizer({
         onClick={onReset}
         disabled={inert}
         className={cn(
-          'w-full rounded px-2 py-1.5 text-xs',
+          'w-full rounded-sm px-2 py-1.5 text-xs',
           'text-[var(--fp-color-text-secondary)]',
           'transition-colors duration-[var(--fp-transition-fast)]',
           'hover:bg-[var(--fp-glass-bg)] hover:text-[var(--fp-color-text)]',

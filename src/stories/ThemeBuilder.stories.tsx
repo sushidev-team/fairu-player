@@ -294,7 +294,7 @@ export const Builder: Story = {
                             type="color"
                             value={value || field.fallback}
                             onChange={(e) => update(field.path, e.target.value)}
-                            className="h-6 w-8 rounded border-0 bg-transparent p-0"
+                            className="h-6 w-8 rounded-sm border-0 bg-transparent p-0"
                           />
                         )}
                         <input
@@ -302,7 +302,7 @@ export const Builder: Story = {
                           value={value}
                           placeholder={field.fallback}
                           onChange={(e) => update(field.path, e.target.value)}
-                          className="w-28 rounded px-1.5 py-0.5 text-[11px]"
+                          className="w-28 rounded-sm px-1.5 py-0.5 text-[11px]"
                           style={{
                             background: 'var(--fp-color-surface)',
                             color: 'var(--fp-color-text)',
@@ -408,7 +408,7 @@ export const Builder: Story = {
                 Gedämpft
               </span>
               <span
-                className="rounded px-2 py-1 text-xs font-semibold"
+                className="rounded-sm px-2 py-1 text-xs font-semibold"
                 style={{
                   background: 'var(--fp-color-accent)',
                   color: '#000',

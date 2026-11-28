@@ -576,7 +576,7 @@ export function EventLog({ entries, onClear, title = 'Events', height = 260, cou
             .map(([event, n]) => (
               <span
                 key={event}
-                className="rounded px-1.5 py-0.5 text-[10px] tabular-nums"
+                className="rounded-sm px-1.5 py-0.5 text-[10px] tabular-nums"
                 style={{ background: 'var(--fp-color-surface)', color: 'var(--fp-color-text-secondary)' }}
               >
                 {event} <strong>{n}</strong>

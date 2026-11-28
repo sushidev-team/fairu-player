@@ -187,7 +187,7 @@ export const Playground: Story = {
             {Array.from({ length: 16 }, (_, i) => (
               <span
                 key={i}
-                className="w-1.5 rounded-sm transition-all duration-150"
+                className="w-1.5 rounded-xs transition-all duration-150"
                 style={{
                   height: `${8 + i * 2}px`,
                   background:

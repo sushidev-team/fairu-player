@@ -152,7 +152,7 @@ export function InfoCard({
       <div
         className={cn(
           'relative',
-          'bg-black/90 backdrop-blur-sm',
+          'bg-black/90 backdrop-blur-xs',
           'rounded-lg overflow-hidden',
           'shadow-xl',
           'cursor-pointer',
@@ -229,7 +229,7 @@ export function InfoCard({
           {/* Card type badge */}
           <div className="flex items-center gap-2 mb-2">
             <span className="text-white/60">{getCardIcon()}</span>
-            <span className="px-1.5 py-0.5 bg-white/10 text-white/60 text-[10px] uppercase rounded">
+            <span className="px-1.5 py-0.5 bg-white/10 text-white/60 text-[10px] uppercase rounded-sm">
               {card.type === 'product' ? 'Sponsored' : card.type}
             </span>
           </div>
@@ -250,7 +250,7 @@ export function InfoCard({
           {card.type === 'product' && card.price && (
             <div className="flex items-center justify-between">
               <span className="text-white font-bold text-lg">{card.price}</span>
-              <span className="px-3 py-1 bg-blue-500 text-white text-xs font-medium rounded hover:bg-blue-600 transition-colors">
+              <span className="px-3 py-1 bg-blue-500 text-white text-xs font-medium rounded-sm hover:bg-blue-600 transition-colors">
                 View
               </span>
             </div>

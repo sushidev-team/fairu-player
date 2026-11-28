@@ -47,7 +47,7 @@ export function StickyPlayer({
           <img
             src={episode.artwork}
             alt=""
-            className="w-12 h-12 rounded-lg object-cover flex-shrink-0"
+            className="w-12 h-12 rounded-lg object-cover shrink-0"
           />
         )}
 

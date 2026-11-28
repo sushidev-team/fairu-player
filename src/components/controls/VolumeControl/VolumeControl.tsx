@@ -129,12 +129,12 @@ export function VolumeControl({
           aria-label={muted ? labels.unmute : labels.mute}
           className={cn(
             'flex items-center justify-center',
-            'w-8 h-8 rounded-full flex-shrink-0',
+            'w-8 h-8 rounded-full shrink-0',
             'text-[var(--fp-color-text-secondary)]',
             'hover:text-[var(--fp-color-text)]',
             'hover:bg-[var(--fp-color-surface-hover)]',
             'transition-all duration-150',
-            'focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)]',
+            'focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)]',
             disabled && 'opacity-50 cursor-not-allowed hover:bg-transparent'
           )}
         >
@@ -320,7 +320,7 @@ export function VolumeControl({
           'hover:text-[var(--fp-color-text)]',
           'hover:bg-[var(--fp-color-surface-hover)]',
           'transition-all duration-150',
-          'focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)]',
+          'focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--fp-color-accent)]',
           disabled && 'opacity-50 cursor-not-allowed hover:bg-transparent'
         )}
       >

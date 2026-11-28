@@ -188,7 +188,7 @@ export function ReelProgress({
 
       {expanded && scrubbable && duration > 0 && (
         <div
-          className="absolute bottom-0 h-3 w-3 -translate-x-1/2 translate-y-1/3 rounded-full bg-white shadow"
+          className="absolute bottom-0 h-3 w-3 -translate-x-1/2 translate-y-1/3 rounded-full bg-white shadow-sm"
           style={{ left: `${percent}%` }}
         />
       )}

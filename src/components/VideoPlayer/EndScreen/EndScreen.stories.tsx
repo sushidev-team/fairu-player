@@ -221,7 +221,7 @@ export const AutoPlayCountdownStory: Story = {
         {!active && (
           <button
             onClick={() => setActive(true)}
-            className="mt-4 px-4 py-2 bg-white text-black rounded"
+            className="mt-4 px-4 py-2 bg-white text-black rounded-sm"
           >
             Restart Countdown
           </button>
@@ -300,7 +300,7 @@ export const Interactive: Story = {
                   setIsEnded(false);
                 }
               }}
-              className="px-4 py-2 bg-white text-black rounded font-medium"
+              className="px-4 py-2 bg-white text-black rounded-sm font-medium"
             >
               {isPlaying ? 'Pause' : 'Play'}
             </button>

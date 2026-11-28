@@ -27,7 +27,7 @@ function StatItemDisplay({
       title={item.tooltip}
     >
       {item.icon && (
-        <span className={cn('flex-shrink-0', compact ? 'w-3.5 h-3.5' : 'w-4 h-4')}>
+        <span className={cn('shrink-0', compact ? 'w-3.5 h-3.5' : 'w-4 h-4')}>
           {item.icon}
         </span>
       )}

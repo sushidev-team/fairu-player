@@ -127,7 +127,7 @@ export const Interactive: Story = {
               setIsPlaying(!isPlaying);
               if (!isPlaying) setCurrentTime(0);
             }}
-            className="px-4 py-2 bg-white text-black rounded font-medium"
+            className="px-4 py-2 bg-white text-black rounded-sm font-medium"
           >
             {isPlaying ? 'Stop' : 'Play Video'}
           </button>

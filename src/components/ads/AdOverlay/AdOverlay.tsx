@@ -32,7 +32,7 @@ export function AdOverlay({ state, controls, className }: AdOverlayProps) {
         'absolute inset-0 flex flex-col',
         'bg-gradient-to-b from-black/90 via-black/70 to-black/90',
         'text-white z-50',
-        'backdrop-blur-sm',
+        'backdrop-blur-xs',
         className
       )}
       role="dialog"
@@ -42,7 +42,7 @@ export function AdOverlay({ state, controls, className }: AdOverlayProps) {
       {/* Top bar with Ad badge and info */}
       <div className="flex items-center justify-between px-4 py-3">
         <div className="flex items-center gap-3">
-          <span className="px-2.5 py-1 bg-[var(--fp-color-accent)] text-white text-[10px] font-bold rounded uppercase tracking-wider">
+          <span className="px-2.5 py-1 bg-[var(--fp-color-accent)] text-white text-[10px] font-bold rounded-sm uppercase tracking-wider">
             Ad
           </span>
           {currentAd.title && (

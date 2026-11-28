@@ -211,13 +211,13 @@ function FairuHostingDemo() {
       {/* Info Panel */}
       <div className="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-lg p-4 text-white text-sm border border-purple-500">
         <div className="flex items-center gap-2 mb-3">
-          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded">FAIRU.APP</span>
+          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded-sm">FAIRU.APP</span>
           <h3 className="text-lg font-semibold">Hosting Mode</h3>
         </div>
         <p className="text-purple-200 mb-4">
           Mit fairu.app benötigst du nur die UUID. URLs werden automatisch generiert.
         </p>
-        <div className="space-y-2 font-mono text-xs bg-black/30 rounded p-3">
+        <div className="space-y-2 font-mono text-xs bg-black/30 rounded-sm p-3">
           <div className="flex flex-wrap">
             <span className="text-purple-300 w-20">UUID:</span>
             <span className="text-blue-400 break-all">{exampleUuid}</span>
@@ -296,10 +296,10 @@ function FairuPlaylistDemo() {
       {/* Info Panel */}
       <div className="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-lg p-4 text-white text-sm border border-purple-500">
         <div className="flex items-center gap-2 mb-3">
-          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded">FAIRU.APP</span>
+          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded-sm">FAIRU.APP</span>
           <h3 className="text-lg font-semibold">Playlist Mode</h3>
         </div>
-        <pre className="text-xs overflow-x-auto bg-black/30 rounded p-3 text-green-300">
+        <pre className="text-xs overflow-x-auto bg-black/30 rounded-sm p-3 text-green-300">
 {`import { createPlaylistFromFairu } from '@fairu/player';
 
 const playlist = createPlaylistFromFairu([
@@ -353,25 +353,25 @@ function FairuUrlUtilitiesDemo() {
     <div className="space-y-4">
       <div className="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-lg p-4 text-white border border-purple-500">
         <div className="flex items-center gap-2 mb-4">
-          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded">FAIRU.APP</span>
+          <span className="px-2 py-1 bg-purple-500 text-xs font-bold rounded-sm">FAIRU.APP</span>
           <h3 className="text-lg font-semibold">URL Utilities</h3>
         </div>
 
         <div className="space-y-4 text-sm">
           {/* Audio URL */}
-          <div className="bg-black/30 rounded p-3">
+          <div className="bg-black/30 rounded-sm p-3">
             <div className="text-purple-300 text-xs mb-1">getFairuAudioUrl(uuid)</div>
             <code className="text-green-400 text-xs break-all">{urls.audio}</code>
           </div>
 
           {/* Cover URL */}
-          <div className="bg-black/30 rounded p-3">
+          <div className="bg-black/30 rounded-sm p-3">
             <div className="text-purple-300 text-xs mb-1">getFairuCoverUrl(uuid, {'{'} width: 400, height: 400 {'}'})</div>
             <code className="text-green-400 text-xs break-all">{urls.cover}</code>
           </div>
 
           {/* Cover WebP */}
-          <div className="bg-black/30 rounded p-3">
+          <div className="bg-black/30 rounded-sm p-3">
             <div className="text-purple-300 text-xs mb-1">getFairuCoverUrl(uuid, {'{'} width: 800, height: 450, format: &apos;webp&apos;, quality: 90 {'}'})</div>
             <code className="text-green-400 text-xs break-all">{urls.coverWebP}</code>
           </div>

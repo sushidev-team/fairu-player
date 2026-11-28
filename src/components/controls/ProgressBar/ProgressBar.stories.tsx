@@ -626,7 +626,7 @@ export const CustomActionRendering: Story = {
             ],
             renderAction: (action, ctx) => (
               <div
-                className="flex h-full items-center justify-center overflow-hidden rounded-sm px-1 text-[9px] font-medium"
+                className="flex h-full items-center justify-center overflow-hidden rounded-xs px-1 text-[9px] font-medium"
                 style={{
                   background: ctx.active ? 'var(--fp-color-accent)' : 'var(--fp-color-surface)',
                   color: ctx.active ? '#000' : 'var(--fp-color-text-secondary)',

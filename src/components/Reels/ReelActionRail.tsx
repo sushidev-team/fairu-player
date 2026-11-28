@@ -43,12 +43,12 @@ function ActionButton({
         event.stopPropagation();
         onClick?.();
       }}
-      className="group flex flex-col items-center gap-1 outline-none"
+      className="group flex flex-col items-center gap-1 outline-hidden"
     >
       <span
         className={cn(
           'flex h-11 w-11 items-center justify-center rounded-full',
-          'bg-black/25 backdrop-blur-sm transition-transform duration-150',
+          'bg-black/25 backdrop-blur-xs transition-transform duration-150',
           'group-hover:bg-black/40 group-active:scale-90',
           'group-focus-visible:ring-2 group-focus-visible:ring-white',
           active ? activeClassName : 'text-white'

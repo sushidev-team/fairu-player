@@ -174,7 +174,7 @@ export const Interactive: Story = {
                 setExpanded(false);
               }
             }}
-            className="px-4 py-2 bg-white text-black rounded font-medium"
+            className="px-4 py-2 bg-white text-black rounded-sm font-medium"
           >
             {isPlaying ? 'Stop' : 'Play Video'}
           </button>
@@ -224,7 +224,7 @@ export const InfoCardIconStory: Story = {
         />
 
         {expanded && (
-          <div className="absolute top-12 right-3 bg-black/80 text-white text-xs p-2 rounded">
+          <div className="absolute top-12 right-3 bg-black/80 text-white text-xs p-2 rounded-sm">
             Cards are now visible
           </div>
         )}

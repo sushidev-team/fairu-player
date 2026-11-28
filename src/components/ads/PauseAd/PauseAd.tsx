@@ -35,7 +35,7 @@ export function PauseAd({ ad, onClick, onDismiss, labels: labelsProp, className 
       )}
     >
       <div className="relative max-h-full max-w-full">
-        <span className="absolute left-2 top-2 rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white/80">
+        <span className="absolute left-2 top-2 rounded-sm bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white/80">
           {labels.pauseAd}
         </span>
 

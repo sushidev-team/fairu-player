@@ -48,7 +48,7 @@ function Recorder() {
                   completed: false,
                 })
               }
-              className="rounded bg-white/10 px-2 py-1 text-xs hover:bg-white/20"
+              className="rounded-sm bg-white/10 px-2 py-1 text-xs hover:bg-white/20"
             >
               30 % ansehen
             </button>
@@ -63,7 +63,7 @@ function Recorder() {
                   completed: true,
                 })
               }
-              className="rounded bg-white/10 px-2 py-1 text-xs hover:bg-white/20"
+              className="rounded-sm bg-white/10 px-2 py-1 text-xs hover:bg-white/20"
             >
               zu Ende
             </button>
@@ -87,7 +87,7 @@ function ResumeRow() {
           {history.resumable.map((entry) => (
             <div key={entry.trackId} className="flex items-center gap-3">
               {entry.artwork && (
-                <img src={entry.artwork} alt="" className="h-9 w-16 rounded object-cover" />
+                <img src={entry.artwork} alt="" className="h-9 w-16 rounded-sm object-cover" />
               )}
               <div className="flex-1">
                 <div className="text-sm">{entry.title}</div>
@@ -99,7 +99,7 @@ function ResumeRow() {
               <button
                 type="button"
                 onClick={() => history.remove(entry.trackId)}
-                className="rounded px-2 py-1 text-xs opacity-60 hover:opacity-100"
+                className="rounded-sm px-2 py-1 text-xs opacity-60 hover:opacity-100"
               >
                 entfernen
               </button>
