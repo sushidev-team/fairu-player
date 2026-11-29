@@ -10,7 +10,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
 
     # 22 is the active LTS, 24 the current one. Node 20 left maintenance in
     # April 2026, so testing against it was testing against a runtime nobody
@@ -48,7 +48,7 @@ jobs:
   # built artefact rather than of the Node version that built it, so checking it
   # once is both correct and half the work.
   size:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
 
     permissions:
       contents: read
@@ -78,7 +78,7 @@ jobs:
         run: npm run size
 
   audit:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
 
     steps:
       - uses: actions/checkout@v6
@@ -105,7 +105,7 @@ jobs:
         run: npm audit --audit-level=high
 
   lint:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
 
     steps:
       - uses: actions/checkout@v6
@@ -131,7 +131,7 @@ jobs:
   # library's devDependencies: Angular, Vue and Svelte together are a large tree
   # that has no business slowing down `npm ci` for everyone else.
   e2e:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
 
     # This job installs and executes a large third-party tree (Angular, Vue,
     # Svelte, a browser) purely to render pages. It has no reason to be able to
@@ -185,7 +185,7 @@ jobs:
           retention-days: 7
 
   storybook:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
 
     steps:
       - uses: actions/checkout@v6
