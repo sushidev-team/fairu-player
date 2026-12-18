@@ -12,13 +12,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
-    # 22 is the active LTS, 24 the current one. Node 20 left maintenance in
-    # April 2026, so testing against it was testing against a runtime nobody
-    # patches any more — and it was the only reason the size-limit engine
-    # constraint ever mattered.
+    # Keep compatibility coverage on the two older supported LTS lines.
     strategy:
       matrix:
-        node-version: [22.x, 24.x, '26.13.1']
+        node-version: [22.x, 24.x, '26.15.1']
 
     steps:
       - uses: actions/checkout@v6
@@ -61,7 +58,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: 'npm'
 
       - name: Install dependencies
@@ -86,7 +83,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: 'npm'
 
       - name: Install dependencies
@@ -113,7 +110,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: 'npm'
 
       - name: Install dependencies
@@ -147,7 +144,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: 'npm'
 
       - name: Install library dependencies
@@ -193,7 +190,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '26.13.1'
+          node-version: '26.15.1'
           cache: 'npm'
 
       - name: Install dependencies

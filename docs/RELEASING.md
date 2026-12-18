@@ -3,7 +3,7 @@
 Merge the release-please PR to create the GitHub tag and run the `Release`
 workflow. The publisher checks out that exact tag, verifies the package version,
 runs tests and builds every exported entry point, including the CDN bundles.
-Publish and Storybook use Node 24 with a regular `npm ci`.
+Publish and Storybook use Node 26 LTS with a regular `npm ci`.
 
 The GitHub release and npm publication are separate steps. A green
 `release-please` job does not mean the package reached npm. Check the `publish`
@@ -11,7 +11,7 @@ job and `npm view @fairu/player version`.
 
 ## Authentication
 
-Node 24's npm supports trusted publishing. The workflow already grants
+The bundled npm supports trusted publishing. The workflow already grants
 `id-token: write`; npm tries OIDC before falling back to `NPM_TOKEN`.
 The package owner must have configured the following trusted publisher in
 the npm settings for `@fairu/player`:
